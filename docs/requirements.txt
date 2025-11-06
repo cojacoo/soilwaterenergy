@@ -1,0 +1,11 @@
+# Documentation build requirements for ReadTheDocs
+
+# Sphinx and extensions
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.2.0
+sphinxcontrib-bibtex>=2.5.0
+myst-parser>=1.0.0
+
+# For autodoc
+numpy>=1.20.0
+scipy>=1.7.0
