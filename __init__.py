@@ -32,6 +32,24 @@ from .physical.properties import (
     get_physical_constants
 )
 
+# Import energy module
+from .energy import (
+    calculate_energy,
+    calculate_energy_curve,
+    find_equilibrium,
+    calculate_binding_energy,
+    energy_from_timeseries,
+    EnergyComponents,
+    EquilibriumPoint,
+    RHO_G_DEFAULT,
+    plot_energy_curve,
+    plot_energy_components,
+    plot_multilayer_energy,
+    plot_timeseries_energy,
+    plot_energy_vs_observations,
+    plot_binding_energy
+)
+
 __version__ = "1.0.0"
 __author__ = "SoilEnergy Team"
 
@@ -626,5 +644,12 @@ __all__ = [
     # Physical properties
     'water_viscosity', 'water_density', 'surface_tension',
     'vapor_conductivity', 'film_conductivity_factor',
-    'beta_factor', 'kelvin_equation_factor', 'get_physical_constants'
+    'beta_factor', 'kelvin_equation_factor', 'get_physical_constants',
+    # Energy calculations
+    'calculate_energy', 'calculate_energy_curve', 'find_equilibrium',
+    'calculate_binding_energy', 'energy_from_timeseries',
+    'EnergyComponents', 'EquilibriumPoint', 'RHO_G_DEFAULT',
+    # Energy visualization
+    'plot_energy_curve', 'plot_energy_components', 'plot_multilayer_energy',
+    'plot_timeseries_energy', 'plot_energy_vs_observations', 'plot_binding_energy'
 ]
